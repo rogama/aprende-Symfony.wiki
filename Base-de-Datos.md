@@ -2,6 +2,6 @@ Deberemos asegurarnos de tener nuestro MySQL configurado correctamente, para ell
 
 y añadiremos las siguientes lineas en el apartado [mysqld]
 
-`[mysqld]`
-`collation-server = utf8_general_ci`
-`character-set-server = utf8`
+`[mysqld]
+collation-server = utf8_general_ci
+character-set-server = utf8`
