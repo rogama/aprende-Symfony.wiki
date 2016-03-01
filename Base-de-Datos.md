@@ -5,3 +5,10 @@ y añadiremos las siguientes lineas en el apartado [mysqld]
     [mysqld]
     collation-server = utf8_general_ci
     character-set-server = utf8
+
+Y reiniciaremos nuestro MySql
+Ahora nos moveremos hasta nuestros fichero update y editaremos alli nuestra conexion a la maquina, para despues teclear
+
+`php app/console doctrine:database:create`
+
+Y crear nuestra BBDD
