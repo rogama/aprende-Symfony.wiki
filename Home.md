@@ -1,1 +1,3 @@
-Welcome to the aprende-Symfony wiki!
+1. Preparacion
+Empezar
+
