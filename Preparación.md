@@ -12,7 +12,7 @@ Y ejecutaremos:
 
 Lo cual nos creara un fichero Symfony en ese directorio, y ejecutaremos
 
-`**php symfony`
+`php symfony`
 
 para probarlo, esto nos data unos pequeños tips, para crear nuevos proyectos.
 Ejecutaremos
