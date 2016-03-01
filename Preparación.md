@@ -3,7 +3,7 @@ Lo primero que necesitamos es tener CURL instalado, como nosotros trabajamos en 
 
 El Siguiente paso sera instalar symfony en nuestro directorio de proyectos:
 Para ello nos moveremos en la consola hasta el directorio deseado, en nuestro caso:
-cd  xampp\htdocs\aprende-symfony
+cd  C:\\xampp\htdocs\aprende-symfony
 Y ejecutaremos:
 
 php -r "file_put_contents('symfony', file_get_contents('http://symfony.com/installer'));"
