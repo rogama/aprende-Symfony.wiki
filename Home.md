@@ -1,3 +1,3 @@
 1. Preparacion
-Empezar
+1. Crea el proyecto
 
