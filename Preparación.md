@@ -17,4 +17,12 @@ Lo cual nos creara un fichero Symfony en ese directorio, y ejecutaremos
 para probarlo, esto nos data unos pequeños tips, para crear nuevos proyectos.
 Ejecutaremos
 
-` php symfony self-update` para segurarnos de tener la última versión
+` php symfony self-update` para segurarnos de tener la última versión.
+
+Aunque no es algo que necesitemos ahora, si que es algo que usaremos más adelante, por lo que conviene configurar composer
+Para hacerlo en Windows deberemos ir a la siguiente URL
+[https://getcomposer.org/download/](https://getcomposer.org/download/)
+
+alli descargar [https://getcomposer.org/Composer-Setup.exe](https://getcomposer.org/Composer-Setup.exe)
+
+Hacer click en siguiente un par de veces y listo
