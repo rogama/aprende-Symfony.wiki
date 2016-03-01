@@ -8,11 +8,11 @@ Para ello nos moveremos en la consola hasta el directorio deseado, en nuestro ca
 
 Y ejecutaremos:
 
-`**php -r "file_put_contents('symfony', file_get_contents('http://symfony.com/installer'));"**`
+`php -r "file_put_contents('symfony', file_get_contents('http://symfony.com/installer'));"`
 
 Lo cual nos creara un fichero Symfony en ese directorio, y ejecutaremos
 
-`**php symfony**`
+`**php symfony`
 
 para probarlo, esto nos data unos pequeños tips, para crear nuevos proyectos.
 Ejecutaremos
